@@ -14,7 +14,7 @@
     { "id": "折跃部署", "race": "Protess", "level": 3, "number": 5,  "value": 750 },
     { "id": "暗影卫队", "race": "Protess", "level": 3, "number": 6,  "value": 1250 },
     
-    { "id": "势不可挡", "race": "Protess", "level": 4, "number": 5,  "value": 1800 },
+    { "id": "势不可挡", "race": "Protess", "level": 4, "number": 3,  "value": 900 },
     { "id": "虚空舰队", "race": "Protess", "level": 4, "number": 5,  "value": 1600 },
     { "id": "凯拉克斯", "race": "Protess", "level": 4, "number": 3,  "value": 1100 },
     { "id": "折跃攻势", "race": "Protess", "level": 4, "number": 5,  "value": 1400 },
@@ -72,14 +72,14 @@
     
     { "id": "陆军学院", "race": "Terran", "level": 4, "number": 6,  "value": 1350 },
     { "id": "护航中队", "race": "Terran", "level": 4, "number": 4, "value": 760 },
-    { "id": "步坦协同", "race": "Terran", "level": 4, "number": 11,  "value": 950 },
+    { "id": "枪兵坦克", "race": "Terran", "level": 4, "number": 11,  "value": 950 },
     { "id": "交叉火力", "race": "Terran", "level": 4, "number": 6,  "value": 1150 },
     { "id": "空军学院", "race": "Terran", "level": 4, "number": 4,  "value": 825 },
     
     { "id": "钢铁洪流", "race": "Terran", "level": 5, "number": 6, "value": 2100 },
     { "id": "泰凯斯", "race": "Terran", "level": 5, "number": 10,  "value": 1650 },
     { "id": "斯台特曼", "race": "Terran", "level": 5, "number": 6,  "value": 1275 },
-    { "id": "外籍军团", "race": "Terran", "level": 5, "number": 4,  "value": 1650 },
+    { "id": "外籍军团", "race": "Terran", "level": 5, "number": 4,  "value": 1175 },
     
     { "id": "沃菲尔德", "race": "Terran", "level": 6, "number": 5, "value": 750 },
     { "id": "游骑兵", "race": "Terran", "level": 6, "number": 2,  "value": 800 },
